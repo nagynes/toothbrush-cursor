@@ -8,4 +8,4 @@ Placeholders to replace before launch: award logos, the generated before/after p
 
 Single file, no build step: open `index.html`. Images are in `img/`.
 
-A 9:16 social video of the brushing cursor is in `media/glint-whitening-cursor.mp4` (re-render with `scripts/record-social.js`).
+A 9:16 social video of the brushing cursor is in `media/glint-whitening-cursor.mp4` (re-render with `scripts/record-social.js`). Its music, `media/glint-track.mp3`, is an original AI-generated track (ElevenLabs Music via Higgsfield).
